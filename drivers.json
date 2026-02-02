@@ -1,0 +1,22 @@
+{
+  "drivers": [
+    {
+      "license_id": "LIC-PK-1234",
+      "years_experience": 5,
+      "qualifications": ["Hazmat", "Long-Haul"],
+      "is_active": true
+    },
+    {
+      "license_id": "LIC-US-5678",
+      "years_experience": 2,
+      "qualifications": ["Short-Haul"],
+      "is_active": true
+    },
+    {
+      "license_id": "LIC-AE-9012",
+      "years_experience": 10,
+      "qualifications": ["Hazmat", "International"],
+      "is_active": false
+    }
+  ]
+}

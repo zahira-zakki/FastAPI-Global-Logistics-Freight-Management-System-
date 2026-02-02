@@ -1,0 +1,21 @@
+[
+  {
+    "code": "WH-US-NY-001",
+    "capacity": 10000,
+    "current_stock": 4500,
+    "sections": {
+      "A": 1500,
+      "B": 2000,
+      "C": 1000
+    }
+  },
+  {
+    "code": "WH-PK-KR-002",
+    "capacity": 8000,
+    "current_stock": 3000,
+    "sections": {
+      "Cold": 1000,
+      "Dry": 2000
+    }
+  }
+]

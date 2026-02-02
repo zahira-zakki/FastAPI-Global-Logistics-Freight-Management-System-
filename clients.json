@@ -1,0 +1,28 @@
+{
+  "clients": [
+    {
+      "client_id": "CLT-12345",
+      "tier": "gold",
+      "contract_value": 50000,
+      "contact_email": "gold.client@gmail.com"
+    },
+    {
+      "client_id": "CLT-67890",
+      "tier": "silver",
+      "contract_value": 30000,
+      "contact_email": "silver.client@gmail.com"
+    },
+    {
+      "client_id": "CLT-54321",
+      "tier": "bronze",
+      "contract_value": 15000,
+      "contact_email": "bronze.client@gmail.com"
+    },
+    {
+      "client_id": "CLT-99887",
+      "tier": "gold",
+      "contract_value": 12000.5,
+      "contact_email": "new.client@example.com"
+    }
+  ]
+}

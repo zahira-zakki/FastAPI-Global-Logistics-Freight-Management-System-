@@ -1,0 +1,22 @@
+{
+  "vehicle": [
+    {
+      "vin": "1HGCM82633A004352",
+      "type": "truck",
+      "fuel_capacity": 300.5,
+      "current_driver_id": "LIC-PK-1234"
+    },
+    {
+      "vin": "JH4TB2H26CC000000",
+      "type": "ship",
+      "fuel_capacity": 5000,
+      "current_driver_id": null
+    },
+    {
+      "vin": "1ABCDFGHJKLMNPRST",
+      "type": "cargo plane",
+      "fuel_capacity": 15000.5,
+      "current_driver_id": null
+    }
+  ]
+}

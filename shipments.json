@@ -1,0 +1,20 @@
+[
+  {
+    "tracking_num": "TRK-1234567890",
+    "weight": 5000,
+    "status": "Pending",
+    "priority": 2
+  },
+  {
+    "tracking_num": "TRK-0987654321",
+    "weight": 12000,
+    "status": "Held-Customs",
+    "priority": 5
+  },
+  {
+    "tracking_num": "TRK-1122334455",
+    "weight": 3000,
+    "status": "Delivered",
+    "priority": 1
+  }
+]
